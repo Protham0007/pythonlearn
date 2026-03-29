@@ -1,0 +1,4 @@
+The marks are: [96, 72, 94, 0, 56]
+The Total is: 318
+The average is: 63.6
+The grade is: C

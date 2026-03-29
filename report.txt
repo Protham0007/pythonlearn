@@ -1,0 +1,5 @@
+
+REPORT GENERATED AT: 2026-01-06 20:35:36
+
+Total people: 4
+Average age: 25.0
